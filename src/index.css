@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+  background-color: rgb(164, 168, 179);
+}
+
+/* Hide scrollbars cleanly for the horizontal hourly timeline */
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}

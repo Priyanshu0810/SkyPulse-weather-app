@@ -1,0 +1,6 @@
+{
+  "name": "Weather & 7-Day Forecast",
+  "description": "Real-time location weather dashboard with seven-day forecast, interactive hourly charts, air quality metrics, and geocoding search.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
